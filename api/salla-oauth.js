@@ -51,7 +51,7 @@ module.exports = async (req, res) => {
       response_type: 'code',
       redirect_uri: redirectUri,
       scope: 'offline_access',
-      state: 'mowar',
+      state: 'mowarsalla2026',
     }).toString();
     res.writeHead(302, { Location: authUrl });
     return res.end();
